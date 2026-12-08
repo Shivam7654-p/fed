@@ -27,9 +27,6 @@ body{
     gap: 30px;
    
 }
-.navbar li{
-    list-style: none;
-}
 .navbar a{
     color:hsla(0, 0%, 99%, 0.999);
     text-decoration: none ;
@@ -37,7 +34,7 @@ body{
 
 }
 .navbar a:hover{
-    color: skyblue;
+    color: #38bdf8;
 }
 
 .btn{
@@ -143,7 +140,7 @@ body{
     }
     .about-box{
         flex: 1;
-        background: #0f2a3d;
+        background: #155e75;
         height: 300px;
         border-radius: 12px;
         display: flex;
@@ -213,7 +210,7 @@ body{
         gap: 25px;
     }
     .cent h2{
-        font-size: 25px;
+        font-size: 32px;
         margin-bottom: 10px;
     }
     .cent p{
@@ -238,20 +235,108 @@ body{
         color: #64748b;
         font-size: 14px;
     }
-    .cr{
-        display: flex;
-        gap: 50px;
+    .tr{
+        text-align: center;
+        margin-bottom: 25px;
     }
-    .cr-le{
-        flex: 1;
+    .tr h2{
+        font-size: 32px;
+        margin-bottom: 10px;
     }
-    .cr-l h3{
-        font-size: 22px;
-        margin-bottom: 15px;
-    }
-    .cr-l p{
-        line-height: 1.7;
-        margin: 10px 0;
+    .tr p{
         color: #64748b;
+        margin-bottom: 40px;
     }
-    
+    .contact-grid{
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 70px;
+        text-align: left;
+    }
+    .contact-left h3{
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    .contact-left p{
+        margin-bottom: 14px;
+        font-size: 14px;
+        color:#334155;
+    }
+    .contact-left .small{
+        color: #64748b;
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+    .contact-form{
+        display: grid;
+        gap: 12px;
+    }
+    .contact-form input, .contact-form textarea{
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #e2e8f0;
+        border-radius: 5px;
+        outline: none;
+        background: white;
+    }
+    .contact-form textarea{
+        height: 130px;
+    }
+    .btn-t{
+        width: 100%;
+        background: #155e75;
+        color: #ffffff;
+        border: none;
+        padding: 14px;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 2px;
+        cursor: pointer;
+    }
+    .btn-t:hover{
+        background: #0f172a;
+    }
+    footer{
+        background: #0f172a;
+        color: white;
+        padding: 50px 80px 25px;
+    }
+    .footer-grid{
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px;
+        text-align: left;
+        margin-bottom: 30px;
+    }
+    .footer-grid h3{
+        color: #38bdf8;
+        margin-bottom: 15px;
+        font-size: 15px;
+    }
+    .footer-grid p{
+        color: #94a3b8;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+    .footer-grid a{
+        display: block;
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 13px;
+        margin-bottom: 11px;
+    }
+    .footer-logo{
+        font-size: 18px;
+
+    }
+    footer hr{
+        border: 1px solid #1e293b;
+    }
+    .co{
+        text-align: center;
+        padding-top: 22px;
+        font-size: 13px;
+        color: #94a3b8;
+    }
