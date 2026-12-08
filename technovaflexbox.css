@@ -126,7 +126,7 @@ body{
     }
     .about-box{
         flex: 1;
-        background: #ffffff;
+        background: #0f2a3d;
         height: 300px;
         border-radius: 12px;
         display: flex;
@@ -184,5 +184,50 @@ body{
     .inf h2{
         color: #38bdf8;
         font-size: 36px;
+    }
+    .cent{
+        text-align: center;
+    }
+    .cent h2{
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    .cent p{
+        color: #64748b;
+    }
+    .r-card{
+        flex: 1 1 30%;
+        min-width: 250px;
+        padding: 25px;
+        border-radius: 10px;
+        background: #f8fafc;
+    }
+    .r-card p{
+         color: #475569;
+         font-size: 14px;
+         line-height: 1.6;
+    }
+    .r-card h4{
+         margin-top: 15px;
+    }
+    .r-card span{
+        color: #64748b;
+        font-size: 14px;
+    }
+    .cr{
+        display: flex;
+        gap: 50px;
+    }
+    .cr-le{
+        flex: 1;
+    }
+    .cr-l h3{
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    .cr-l p{
+        line-height: 1.7;
+        margin: 10px 0;
+        color: #64748b;
     }
     
