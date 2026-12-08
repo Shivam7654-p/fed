@@ -86,8 +86,16 @@ body{
         color: #64748b;
         margin-bottom: 40px;
     }
+    .flex-cont{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 25px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
     .flex-container{
-        display: flex;
+        display: grid;
+        grid-template-columns: auto auto auto;
         gap: 25px;
         justify-content: space-between;
         flex-wrap: wrap;
@@ -175,7 +183,8 @@ body{
     .inf{
         background: #0b1220;
         color: #ffffff;
-        display: flex;
+        display: grid;
+        grid-template-columns: auto auto auto auto;
         justify-content: space-around;
         align-items: center;
         padding: 50px 80px;
@@ -187,6 +196,12 @@ body{
     }
     .cent{
         text-align: center;
+        margin-bottom: 25px;
+    }
+    .flex-cent{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 25px;
     }
     .cent h2{
         font-size: 25px;
@@ -200,10 +215,10 @@ body{
         min-width: 250px;
         padding: 25px;
         border-radius: 10px;
-        background: #f8fafc;
+        background: #f1f5fa;
     }
     .r-card p{
-         color: #475569;
+         color: #527f8a;
          font-size: 14px;
          line-height: 1.6;
     }
